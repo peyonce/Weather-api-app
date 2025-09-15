@@ -1,0 +1,137 @@
+/* Home.module.css */
+
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.searchForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.searchInput {
+    padding: 10px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.searchButton {
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.searchButton:hover {
+    background-color: #2980b9;
+}
+
+.loading {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.weatherCard {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    text-align: center;
+}
+
+.weatherCard h2 {
+    font-size: 2rem;
+    color: #2980b9;
+}
+
+.weatherCard p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.weatherCard p span {
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .searchInput {
+        max-width: 250px;
+    }
+
+    .weatherCard {
+        padding: 15px;
+    }
+
+    .weatherCard h2 {
+        font-size: 1.8rem;
+    }
+
+    .weatherCard p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .searchInput {
+        max-width: 200px;
+    }
+
+    .searchButton {
+        width: 100%;
+    }
+
+    .weatherCard {
+        padding: 10px;
+    }
+
+    .weatherCard h2 {
+        font-size: 1.6rem;
+    }
+
+    .weatherCard p {
+        font-size: 0.9rem;
+    }
+}
